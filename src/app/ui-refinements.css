@@ -98,3 +98,8 @@
     gap: 12px;
   }
 }
+
+/* La galería de inicio mantiene tres columnas a lo ancho de su sección. */
+.rk-cc-tarjetas-zona .rk-cc-rejilla {
+  max-width: none;
+}
