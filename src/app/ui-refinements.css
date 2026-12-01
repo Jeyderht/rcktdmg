@@ -160,7 +160,8 @@
   }
 }
 
-main.mx-auto.w-full {
+main.mx-auto.w-full,
+.rk-app-contenido > main {
   padding-left: max(var(--rk-page-gutter), env(safe-area-inset-left));
   padding-right: max(var(--rk-page-gutter), env(safe-area-inset-right));
 }
@@ -257,4 +258,39 @@ main.mx-auto.w-full {
 [data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton:focus-visible {
   outline: 2px solid rgb(var(--pal-blanco));
   outline-offset: 3px;
+}
+
+/* Las superficies de formulario conservan el mismo tratamiento en la
+   cuenta, el panel de creadores, administración y las páginas públicas. */
+[data-theme] :is(.rk-input, .rk-select, .rk-textarea) {
+  --rk-in-relleno: rgb(var(--rk-surface));
+  --rk-in-borde: var(--rk-border-color);
+  --rk-in-borde-alto: var(--rk-border-color);
+  --rk-in-brillo: 0 0 0 transparent;
+  border-radius: 14px;
+}
+
+[data-theme] :is(.rk-input, .rk-select, .rk-textarea):not([aria-invalid="true"]):focus-visible {
+  outline: 2px solid rgb(var(--rk-foreground) / 0.55);
+  outline-offset: 2px;
+}
+
+[data-theme] .rk-select:not([multiple]):not([size]) {
+  min-height: 48px;
+  padding-inline-end: 44px;
+}
+
+[data-theme] .rk-select.w-auto {
+  width: auto;
+  max-width: 100%;
+}
+
+.rk-app-contenido > main {
+  padding-top: 24px;
+}
+
+@media (min-width: 1024px) {
+  .rk-app-contenido > main {
+    padding-top: 32px;
+  }
 }

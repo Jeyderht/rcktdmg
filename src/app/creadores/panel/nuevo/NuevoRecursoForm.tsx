@@ -369,7 +369,7 @@ export default function NuevoRecursoForm({
               id="formato"
               value={formato?.clave ?? ""}
               onChange={(e) => setClaveFormato(e.target.value)}
-              className="rk-input w-full"
+              className="rk-select w-full"
             >
               {tipo.formatos.map((f) => (
                 <option key={f.clave} value={f.clave}>

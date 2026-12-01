@@ -579,7 +579,7 @@ export default function ColeccionesManager() {
                 value={filtroCategoria}
                 onChange={(e) => setFiltroCategoria(e.target.value)}
                 aria-label="Filtrar por categoría"
-                className="rk-input w-auto"
+                className="rk-select w-auto"
               >
                 <option value="">Todas las categorías</option>
 
