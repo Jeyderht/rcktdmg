@@ -103,3 +103,34 @@
 .rk-cc-tarjetas-zona .rk-cc-rejilla {
   max-width: none;
 }
+
+/* Catálogo de la tienda: portadas protagonistas y filtros más fáciles de leer. */
+@media (min-width: 1024px) {
+  .rk-explorar .rk-galeria {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .rk-explorar .rk-galeria-item,
+  .rk-explorar .rk-galeria > div {
+    border-radius: 16px;
+  }
+
+  .rk-explorar .rk-galeria-item {
+    box-shadow: 0 0 0 1px var(--rk-border-color);
+  }
+
+  .rk-explorar .rk-filtros-escritorio {
+    padding-inline: 14px;
+    scrollbar-color: rgb(var(--rk-foreground) / 0.24) transparent;
+  }
+
+  .rk-explorar .rk-filtros-escritorio .rk-filter-option[aria-current="true"] {
+    border-radius: 8px;
+    background: rgb(var(--rk-foreground) / 0.07);
+  }
+
+  .rk-explorar .rk-explorar-contador {
+    font-variant-numeric: tabular-nums;
+  }
+}
