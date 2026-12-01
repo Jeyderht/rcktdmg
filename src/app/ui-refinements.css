@@ -99,16 +99,24 @@
   }
 }
 
-/* La galería de inicio mantiene tres columnas a lo ancho de su sección. */
-.rk-cc-tarjetas-zona .rk-cc-rejilla {
-  max-width: none;
+/* Más recursos por fila en pantallas amplias. */
+@media (min-width: 1024px) {
+  .rk-cc-tarjetas-zona .rk-cc-rejilla {
+    max-width: none;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .rk-cc-tarjetas-zona .rk-cc-rejilla {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 }
 
 /* Catálogo de la tienda: portadas protagonistas y filtros más fáciles de leer. */
 @media (min-width: 1024px) {
   .rk-explorar .rk-galeria {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    gap: 14px;
   }
 
   .rk-explorar .rk-galeria-item,
