@@ -142,3 +142,91 @@
     font-variant-numeric: tabular-nums;
   }
 }
+
+/* Márgenes de página compartidos por el catálogo, las fichas y los paneles. */
+:root {
+  --rk-page-gutter: 16px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --rk-page-gutter: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --rk-page-gutter: 32px;
+  }
+}
+
+main.mx-auto.w-full {
+  padding-left: max(var(--rk-page-gutter), env(safe-area-inset-left));
+  padding-right: max(var(--rk-page-gutter), env(safe-area-inset-right));
+}
+
+.rk-explorar {
+  --rk-explorar-gutter: var(--rk-page-gutter);
+}
+
+.rk-inicio .rk-cc {
+  --rk-cc-lado: var(--rk-page-gutter);
+}
+
+/* Los títulos y acentos tipográficos usan la tinta del tema activo. */
+[data-theme] :is(.rk-title, .rk-display, .rk-text-iris, .rk-hc-letras) {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  color: var(--rx-texto, rgb(var(--rk-foreground)));
+}
+
+[data-theme="light"] .rk-onyx :is(.rk-title, .rk-display) {
+  background: none;
+  color: inherit;
+}
+
+[data-theme] .rk-hc-letras {
+  animation: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Misma superficie para selectores nativos y listas de sugerencias. */
+[data-theme] select:is(.rk-input, .rk-select) {
+  min-height: 48px;
+  border-radius: 14px;
+  background-color: rgb(var(--rk-surface));
+  color: rgb(var(--rk-foreground));
+}
+
+[data-theme="dark"] select {
+  color-scheme: dark;
+}
+
+[data-theme="light"] select {
+  color-scheme: light;
+}
+
+[data-theme] select:is(.rk-input, .rk-select) option {
+  background: rgb(var(--rk-surface));
+  color: rgb(var(--rk-foreground));
+}
+
+[data-theme] :is(.rk-sugerencias, .rk-card-elevated)[role="listbox"] {
+  border: 1px solid var(--rk-border-color);
+  border-radius: 16px;
+  background: rgb(var(--rk-surface));
+  color: rgb(var(--rk-foreground));
+  padding: 6px;
+}
+
+[data-theme] :is(.rk-sugerencias, .rk-card-elevated)[role="listbox"] [role="option"] {
+  min-height: 44px;
+  border-radius: 10px;
+}
+
+[data-theme] :is(.rk-sugerencias, .rk-card-elevated)[role="listbox"] [role="option"][aria-selected="true"] {
+  background: rgb(var(--rk-foreground) / 0.08);
+}
