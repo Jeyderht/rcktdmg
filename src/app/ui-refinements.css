@@ -230,3 +230,31 @@ main.mx-auto.w-full {
 [data-theme] :is(.rk-sugerencias, .rk-card-elevated)[role="listbox"] [role="option"][aria-selected="true"] {
   background: rgb(var(--rk-foreground) / 0.08);
 }
+
+/* Aviso de miembros: tipografía limpia y un botón legible sobre cualquier portada. */
+.rk-bloqueo-aviso .rk-bloqueo-texto {
+  text-shadow: none;
+  background: rgb(var(--pal-negro) / 0.72);
+  border-radius: 5px;
+  padding: 3px 5px;
+}
+
+[data-theme] .rk-bloqueo-aviso .rk-btn.rk-bloqueo-boton,
+[data-theme] .rk-bloqueo-aviso .rk-btn.rk-bloqueo-boton:is(:hover, :focus-visible, :active) {
+  background: rgb(var(--pal-blanco));
+  border-color: transparent;
+  color: rgb(var(--pal-negro));
+  -webkit-text-fill-color: currentColor;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+[data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton::before,
+[data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton::after {
+  display: none;
+}
+
+[data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton:focus-visible {
+  outline: 2px solid rgb(var(--pal-blanco));
+  outline-offset: 3px;
+}
