@@ -40,7 +40,7 @@ export default function AvisoBloqueo({
 
         <Link
           href={conDestino("/registro", ficha)}
-          className="rk-btn rk-btn-compact rk-bloqueo-boton"
+          className="rk-btn rk-btn-compact rk-bloqueo-boton rk-btn-registro-blanco"
         >
           Regístrate gratis
         </Link>

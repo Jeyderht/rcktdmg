@@ -237,7 +237,7 @@ main.mx-auto.w-full,
   color: rgb(var(--pal-blanco));
   background: rgb(var(--pal-negro) / .72);
 }
-.rk-bloqueo-aviso .rk-bloqueo-texto {
+.rk-bloqueo-texto {
   text-shadow: none;
   font-weight: 600;
   line-height: 1.3;
@@ -248,8 +248,8 @@ main.mx-auto.w-full,
   padding: 3px 5px;
 }
 
-[data-theme] .rk-bloqueo-aviso .rk-btn.rk-bloqueo-boton,
-[data-theme] .rk-bloqueo-aviso .rk-btn.rk-bloqueo-boton:is(:hover, :focus-visible, :active) {
+[data-theme] .rk-btn.rk-btn-registro-blanco,
+[data-theme] .rk-btn.rk-btn-registro-blanco:is(:hover, :focus-visible, :active) {
   background: rgb(var(--pal-blanco));
   border-color: transparent;
   color: rgb(var(--pal-negro));
@@ -258,12 +258,12 @@ main.mx-auto.w-full,
   text-shadow: none;
 }
 
-[data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton::before,
-[data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton::after {
+[data-theme] .rk-btn.rk-btn-registro-blanco::before,
+[data-theme] .rk-btn.rk-btn-registro-blanco::after {
   display: none;
 }
 
-[data-theme] .rk-bloqueo-aviso .rk-bloqueo-boton:focus-visible {
+[data-theme] .rk-btn.rk-btn-registro-blanco:focus-visible {
   outline: 2px solid rgb(var(--pal-blanco));
   outline-offset: 3px;
 }
