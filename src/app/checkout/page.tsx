@@ -255,7 +255,7 @@ export default function CheckoutPage() {
       <>
         <Navbar />
 
-        <main className="mx-auto w-full max-w-5xl px-4 pb-16 pt-10 sm:px-5">
+        <main className="mx-auto w-full max-w-5xl rk-page">
           <div className="rk-skeleton" style={{ height: 128, borderRadius: 24 }} />
         </main>
       </>
@@ -267,7 +267,7 @@ export default function CheckoutPage() {
       <>
         <Navbar />
 
-        <main className="mx-auto w-full max-w-5xl px-4 pb-16 pt-8 sm:px-5 lg:pt-12">
+        <main className="mx-auto w-full max-w-5xl rk-page">
           <div className="rk-empty">
             <span aria-hidden className="rk-empty-icon">
               <IconoBolsaCompra />
@@ -322,7 +322,7 @@ export default function CheckoutPage() {
     <>
       <Navbar />
 
-      <main className="mx-auto w-full max-w-5xl px-4 pb-16 pt-8 sm:px-5 lg:pb-24 lg:pt-12">
+      <main className="mx-auto w-full max-w-5xl rk-page">
 
         <Link href="/carrito" className="rk-auth-back">
           <ArrowLeft aria-hidden />
@@ -330,7 +330,7 @@ export default function CheckoutPage() {
         </Link>
 
         {/* AVANCE: carrito hecho, confirmación en curso, pago pendiente */}
-        <ol className="rk-steps-line mb-7" aria-label="Pasos de la compra">
+        <ol className="rk-steps-line mb-6" aria-label="Pasos de la compra">
           <li className="is-done">
             <span className="rk-steps-dot">
               <Check aria-hidden />
@@ -352,7 +352,7 @@ export default function CheckoutPage() {
         <div className="rk-enter">
           <p className="rk-eyebrow">Paso final</p>
 
-          <h1 className="mt-2 text-[2rem] font-semibold leading-tight sm:text-4xl">
+          <h1 className="rk-title mt-2 text-[2rem] sm:text-4xl">
             Confirmar pedido
           </h1>
 
@@ -362,7 +362,7 @@ export default function CheckoutPage() {
         </div>
 
         {/* RESUMEN · pase de abordar (el mismo del carrito) */}
-        <div className="rk-enter rk-enter-1 mx-auto mt-6 grid max-w-lg gap-3">
+        <div className="rk-enter rk-enter-1 mt-6 grid max-w-lg gap-4">
           <article className="rk-receipt">
             <header className="rk-receipt-head">
               <div>

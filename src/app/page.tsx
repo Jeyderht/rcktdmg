@@ -222,9 +222,7 @@ export default async function Home() {
                   <path className="rk-hc-sello-flecha" d="M68 52 L52 68 M52 56 L52 68 L64 68" />
                 </svg>
                 {/*
-                  Titular partido en tres líneas. La «e» de «crear»
-                  es un interruptor que se enciende y se apaga; el
-                  texto accesible va completo en aria-label.
+                  El texto accesible del titular va completo en aria-label.
                 */}
                 <h1
                   className="rk-hc-titulo"
@@ -234,11 +232,7 @@ export default async function Home() {
                     Todo lo que necesitas para
                   </span>
                   <span aria-hidden className="rk-hc-gigante">
-                    <span className="rk-hc-letras">cr</span>
-                    <span className="rk-hc-switch">
-                      <i />
-                    </span>
-                    <span className="rk-hc-letras">ar</span>
+                    <span className="rk-hc-letras">crear</span>
                   </span>
                   <span aria-hidden className="rk-hc-l3">
                     <PalabrasEscritas

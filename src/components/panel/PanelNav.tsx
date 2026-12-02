@@ -491,7 +491,7 @@ function PanelNavInterno({
           </Link>
         </header>
 
-        <div className="rk-app-contenido">{children}</div>
+        <div className="rk-app-contenido rk-panel-content">{children}</div>
       </div>
     </div>
   );
@@ -510,7 +510,7 @@ export default function PanelNav(props: {
   children: React.ReactNode;
 }) {
   return (
-    <Suspense fallback={<div className="rk-app-contenido">{props.children}</div>}>
+    <Suspense fallback={<div className="rk-app-contenido rk-panel-content">{props.children}</div>}>
       <PanelNavInterno {...props} />
     </Suspense>
   );

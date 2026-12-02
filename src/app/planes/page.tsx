@@ -34,11 +34,11 @@ export default async function PlansPage() {
     <>
       <Navbar />
 
-      <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-8 sm:px-5 lg:pb-24 lg:pt-12">
+      <main className="mx-auto w-full max-w-6xl rk-page">
 
         {/* ENCABEZADO */}
         <section className="rk-enter">
-          <div className="rk-glass rounded-rk-xl px-6 py-10 text-center sm:px-10 sm:py-12">
+          <div className="rk-glass rounded-rk-xl px-5 py-8 text-center sm:px-10 sm:py-12">
             <p className="rk-eyebrow">RcktX</p>
 
             <h1 className="mt-2.5 text-[2rem] font-semibold leading-tight sm:text-4xl lg:text-5xl">

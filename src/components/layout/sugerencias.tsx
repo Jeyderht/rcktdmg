@@ -121,7 +121,7 @@ export function ListaSugerencias({
       id={id}
       role="listbox"
       aria-label="Sugerencias de búsqueda"
-      className={`rk-sugerencias rk-float absolute left-0 right-0 top-[calc(100%+0.5rem)] z-50 max-h-[22rem] overflow-y-auto rounded-rk-md py-1.5 ${className}`}
+      className={`rk-sugerencias rk-float absolute left-0 right-0 top-[calc(100%+0.5rem)] z-50 max-h-[min(22rem,50dvh)] overflow-y-auto overscroll-contain rounded-rk-md ${className}`}
     >
       {!hayTexto && (
         <li className="px-4 pb-1 pt-1.5">
@@ -143,9 +143,7 @@ export function ListaSugerencias({
               href={opcion.href}
               onClick={onElegir}
               onMouseEnter={() => onResaltar(indice)}
-              className={`flex min-h-[2.75rem] items-center gap-3 px-4 py-2 text-sm transition-colors duration-fast ease-rk ${
-                indice === activo ? "bg-ink/[0.06]" : ""
-              }`}
+              className="flex min-h-[2.75rem] items-center gap-3 px-3 py-2 text-sm transition-colors duration-fast ease-rk"
             >
               <Icono
                 size={15}

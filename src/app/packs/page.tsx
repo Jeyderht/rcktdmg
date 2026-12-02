@@ -32,7 +32,7 @@ export default async function PacksPage() {
     <>
       <Navbar />
 
-      <main className="mx-auto w-full max-w-7xl px-4 pb-16 pt-6 sm:px-5 lg:px-8 lg:pb-20 lg:pt-10">
+      <main className="mx-auto w-full rk-catalog-width rk-page">
         <section className="rk-fade-up">
           <p className="rk-kicker">RcktX Store</p>
 

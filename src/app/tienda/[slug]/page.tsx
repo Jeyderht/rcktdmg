@@ -489,12 +489,12 @@ export default async function ProductPage({
                 }}
             />
 
-            <main className="rk-product-page mx-auto w-full max-w-6xl px-5 pb-16 pt-6 sm:px-8 lg:px-10 lg:pb-24 lg:pt-9">
+            <main className="rk-product-page mx-auto w-full max-w-6xl rk-page">
 
                 {/* ══════════ BREADCRUMBS ══════════ */}
                 <nav
                     aria-label="Ruta de navegación"
-                    className="rk-fade-up mb-3 flex items-center gap-1 overflow-x-auto text-[13px] text-ink/60"
+                    className="rk-fade-up mb-4 flex items-center gap-1 overflow-x-auto text-[13px] text-ink/60"
                 >
                     <Link
                         href="/tienda"
@@ -528,7 +528,7 @@ export default async function ProductPage({
                     columna ancha lo volvería desproporcionadamente
                     alto en escritorio.
                 */}
-                <div className="grid min-w-0 items-start gap-8 lg:grid-cols-[minmax(0,23rem)_minmax(0,1fr)] lg:gap-12">
+                <div className="grid min-w-0 items-start gap-6 lg:grid-cols-[minmax(0,23rem)_minmax(0,1fr)] lg:gap-10">
 
                     {/* ══════════ GALERÍA ══════════ */}
                     <div className="rk-fade-up w-full min-w-0">

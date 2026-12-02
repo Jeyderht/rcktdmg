@@ -79,7 +79,7 @@ export default async function CategoriesPage() {
     <>
       <Navbar />
 
-      <main className="mx-auto w-full max-w-7xl px-4 pb-16 pt-8 sm:px-5 lg:px-8 lg:pb-24 lg:pt-12">
+      <main className="mx-auto w-full rk-catalog-width rk-page">
 
         {/* ENCABEZADO */}
         <section className="rk-fade-up relative isolate overflow-hidden">

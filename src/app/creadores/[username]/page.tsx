@@ -331,7 +331,7 @@ export default async function CreatorPublicProfile({
     <>
       <Navbar />
 
-      <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-5 lg:pb-24 lg:pt-8">
+      <main className="mx-auto w-full max-w-6xl rk-page">
 
         {/* PERFIL · centrado, con la portada fundida detrás */}
         <section className="rk-enter">

@@ -112,7 +112,7 @@ export default function Cart() {
             <>
                 <Navbar />
 
-                <main className="mx-auto w-full max-w-5xl px-4 pb-16 pt-10 sm:px-5">
+                <main className="mx-auto w-full max-w-5xl rk-page">
                     <div className="rk-card h-32 animate-pulse" />
                 </main>
             </>
@@ -123,7 +123,7 @@ export default function Cart() {
         <>
             <Navbar />
 
-            <main className="mx-auto w-full max-w-5xl px-4 pb-16 pt-8 sm:px-5 lg:pb-24 lg:pt-12">
+            <main className="mx-auto w-full max-w-5xl rk-page">
 
                 {/* ENCABEZADO */}
                 <div className="rk-enter flex flex-wrap items-end justify-between gap-4">

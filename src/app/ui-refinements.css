@@ -232,9 +232,17 @@ main.mx-auto.w-full,
   background: rgb(var(--rk-foreground) / 0.08);
 }
 
-/* Aviso de miembros: tipografía limpia y un botón legible sobre cualquier portada. */
+/* Aviso de miembros sobre la portada. */
+.rk-bloqueo-candado {
+  color: rgb(var(--pal-blanco));
+  background: rgb(var(--pal-negro) / .72);
+}
 .rk-bloqueo-aviso .rk-bloqueo-texto {
   text-shadow: none;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: normal;
+  text-transform: none;
   background: rgb(var(--pal-negro) / 0.72);
   border-radius: 5px;
   padding: 3px 5px;
@@ -293,4 +301,86 @@ main.mx-auto.w-full,
   .rk-app-contenido > main {
     padding-top: 32px;
   }
+}
+
+/* Ritmo de las páginas de contenido y de los paneles. */
+.rk-page {
+  padding-block: clamp(24px, 3vw, 40px) clamp(64px, 6vw, 96px);
+}
+
+.rk-catalog-width {
+  max-width: 96rem;
+}
+
+.rk-panel-content > :is(main, .rk-dash) {
+  min-width: 0;
+}
+
+.rk-panel-content > .rk-dash {
+  padding-inline: var(--rk-page-gutter);
+}
+
+[data-theme] .rk-panel-surface {
+  background: rgb(var(--rk-surface));
+  color: rgb(var(--rk-foreground));
+  border: 1px solid var(--rk-border-color);
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+.rk-app-contenido .rk-card,
+.rk-page :is(.rk-cart-item, .rk-receipt) {
+  border-radius: 16px;
+}
+
+[data-theme] .rk-buscador {
+  min-height: 48px;
+  border-radius: 14px;
+  background: rgb(var(--rk-surface));
+  border: 1px solid var(--rk-border-color);
+  box-shadow: none;
+}
+
+[data-theme] .rk-buscador:focus-within {
+  outline: 2px solid rgb(var(--rk-foreground) / .55);
+  outline-offset: 2px;
+}
+
+[data-theme] :is(.rk-input, .rk-select, .rk-textarea)[aria-invalid="true"] {
+  border-color: rgb(var(--rk-foreground) / .65);
+  outline: 1px dashed currentColor;
+  outline-offset: 2px;
+}
+
+:where(.rk-input, .rk-select, .rk-textarea):disabled {
+  opacity: .6;
+}
+
+@media (min-width: 1200px) {
+  .rk-explorar .rk-galeria {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1536px) {
+  .rk-explorar .rk-galeria {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .rk-cc-tarjetas-zona .rk-cc-rejilla {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+[data-theme] .rk-filter-sheet {
+  background: rgb(var(--rk-surface));
+  border-color: var(--rk-border-color);
+}
+
+[data-theme] .rk-filter-sheet .rk-sheet-foot .rk-btn {
+  min-height: 44px;
+}
+
+[data-theme] .rk-sugerencias[role="listbox"] [role="option"]:focus-visible {
+  outline-offset: -2px;
 }

@@ -191,7 +191,7 @@ export default function FiltrosMoviles({
         <button
           type="button"
           onClick={() => abrir("filtros")}
-          className="rk-btn rk-btn-line rk-filtro-acceso"
+          className="rk-btn rk-btn-line rk-filtro-acceso min-h-[44px]"
         >
           <SlidersHorizontal size={15} />
           Filtros
@@ -205,7 +205,7 @@ export default function FiltrosMoviles({
         <button
           type="button"
           onClick={() => abrir("orden")}
-          className="rk-btn rk-btn-line rk-filtro-acceso"
+          className="rk-btn rk-btn-line rk-filtro-acceso min-h-[44px]"
         >
           <ArrowUpDown size={15} />
           <span>{ordenActual.etiqueta}</span>
@@ -231,7 +231,7 @@ export default function FiltrosMoviles({
           <div
             ref={panel}
             tabIndex={-1}
-            className="rk-sheet-panel animate-fade-up outline-none"
+            className="rk-sheet-panel rk-filter-sheet animate-fade-up outline-none"
           >
             <span aria-hidden className="rk-menu-grabber" />
 

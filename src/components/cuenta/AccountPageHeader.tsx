@@ -39,13 +39,13 @@ export default function AccountPageHeader({
         {backLabel}
       </Link>
 
-      <div className="flex flex-wrap items-end justify-between gap-x-5 gap-y-4">
+      <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
           <h1 className="rk-title text-[1.75rem] sm:text-4xl">
             {title}
           </h1>
 
-          <p className="mt-2.5 max-w-xl text-[15px] leading-7 text-ink/60">
+          <p className="mt-2 max-w-xl text-sm leading-6 text-ink/60">
             {subtitle}
           </p>
         </div>

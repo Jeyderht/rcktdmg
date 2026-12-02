@@ -32,7 +32,7 @@ export default function AvisoBloqueo({
           Un div y un <p>, no spans: la hoja de la galería oculta los
           span.rk-glass-on-image, y este aviso tiene que verse ahí.
         */}
-        <div className="rk-glass-on-image rk-bloqueo-candado">
+        <div className="rk-bloqueo-candado">
           <Lock aria-hidden />
         </div>
 
@@ -40,7 +40,7 @@ export default function AvisoBloqueo({
 
         <Link
           href={conDestino("/registro", ficha)}
-          className="rk-btn rk-btn-primary rk-btn-compact rk-bloqueo-boton"
+          className="rk-btn rk-btn-compact rk-bloqueo-boton"
         >
           Regístrate gratis
         </Link>
