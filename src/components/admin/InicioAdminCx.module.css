@@ -1,0 +1,382 @@
+/* Rediseño del Dashboard de Administración.
+   Usa exclusivamente los tokens del sistema global RcktX.
+   Todo queda aislado bajo .dashboard: no afecta a otros paneles. */
+
+.dashboard {
+  width: 100%;
+  min-width: 0;
+}
+
+.dashboard :global(.rk-cx) {
+  width: 100%;
+  max-width: none;
+  color: var(--rx-texto);
+}
+
+.dashboard :global(.rk-cx-w) {
+  width: min(100%, 1600px);
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: 26px clamp(16px, 2.5vw, 38px) 56px;
+}
+
+.dashboard :global(.rk-cx-kp) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0 0 26px;
+}
+
+.dashboard :global(.rk-cx-kp > *) {
+  min-width: 0;
+  min-height: 132px;
+  padding: 20px;
+  border: 1px solid var(--rx-b-card);
+  border-radius: var(--rk-radius-xl);
+  background: var(--rx-vidrio-tarjeta);
+  box-shadow: var(--rx-sombra-base);
+  -webkit-backdrop-filter: var(--rx-blur-tarjeta);
+  backdrop-filter: var(--rx-blur-tarjeta);
+}
+
+.dashboard :global(.rk-cx-sec) {
+  min-width: 0;
+  margin: 0 0 24px;
+  padding: clamp(16px, 1.8vw, 26px);
+  border: 1px solid var(--rx-b-card);
+  border-radius: var(--rk-radius-xl);
+  background: var(--rx-vidrio-tarjeta);
+  box-shadow: var(--rx-sombra-base);
+  -webkit-backdrop-filter: var(--rx-blur-tarjeta);
+  backdrop-filter: var(--rx-blur-tarjeta);
+}
+
+.dashboard :global(.rk-cx-sh) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+
+.dashboard :global(.rk-cx-sh h3),
+.dashboard :global(.rk-cx-fol h3) {
+  margin: 0;
+  color: var(--rx-texto);
+  font-size: clamp(15px, 1.1vw, 18px);
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+
+.dashboard :global(.rk-cx-sh p) {
+  margin: 5px 0 0;
+  color: rgb(var(--rk-muted) / var(--rk-muted-alpha));
+  font-size: 12px;
+}
+
+.dashboard :global(.rk-cx-g4) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.dashboard :global(.rk-cx-g4 > li) {
+  min-width: 0;
+}
+
+.dashboard :global(.rk-cx-av) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dashboard :global(.rk-cx-a) {
+  display: flex;
+  min-width: 0;
+  min-height: 72px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--rx-b-card);
+  border-radius: var(--rk-radius-lg);
+  background: rgb(var(--rk-foreground) / .025);
+  color: var(--rx-texto);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dashboard :global(.rk-cx-a small) {
+  margin-left: auto;
+  color: rgb(var(--rk-muted) / var(--rk-muted-alpha));
+  font-size: 10px;
+  font-weight: 500;
+  text-align: right;
+}
+
+.dashboard :global(.rk-cx-a > span:first-child) {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--rx-b-card);
+  border-radius: 50%;
+  background: rgb(var(--rk-foreground) / .06);
+}
+
+.dashboard :global(.rk-cx-q) {
+  overflow-x: auto;
+  border: 1px solid var(--rx-b-card);
+  border-radius: var(--rk-radius-lg);
+}
+
+.dashboard :global(.rk-cx-qh),
+.dashboard :global(.rk-cx-qr) {
+  display: grid;
+  grid-template-columns: minmax(48px, .55fr) minmax(180px, 2fr) minmax(130px, 1.2fr) minmax(100px, .8fr) minmax(90px, .65fr);
+  align-items: center;
+  gap: 14px;
+  min-width: 680px;
+  padding: 12px 16px;
+}
+
+.dashboard :global(.rk-cx-qh) {
+  border-bottom: 1px solid var(--rx-b-card);
+  background: rgb(var(--rk-foreground) / .035);
+  color: rgb(var(--rk-muted) / var(--rk-muted-alpha));
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.dashboard :global(.rk-cx-qr) {
+  min-height: 76px;
+  border-bottom: 1px solid var(--rx-b-card);
+  color: var(--rx-texto);
+  font-size: 12px;
+}
+
+.dashboard :global(.rk-cx-qr:last-child) {
+  border-bottom: 0;
+}
+
+.dashboard :global(.rk-cx-qr b) {
+  display: block;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.dashboard :global(.rk-cx-qr small) {
+  display: block;
+  margin-top: 4px;
+  color: rgb(var(--rk-muted) / var(--rk-muted-alpha));
+  font-size: 10px;
+}
+
+.dashboard :global(.rk-cx-qi) {
+  position: relative;
+  width: 44px;
+  min-height: 52px;
+  overflow: hidden;
+  border: 1px solid var(--rx-b-card);
+  border-radius: 8px;
+  background: rgb(var(--rk-foreground) / .04);
+}
+
+.dashboard :global(.rk-cx-badge),
+.dashboard :global(.rk-cx-sel) {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border: 1px solid var(--rx-b-boton);
+  border-radius: 999px;
+  color: var(--rx-texto);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--rx-t-micro) var(--rx-curva), border-color var(--rx-t-micro) var(--rx-curva), transform var(--rx-t-micro) var(--rx-curva);
+}
+
+.dashboard :global(.rk-cx-badge-l) {
+  background: rgb(var(--rk-foreground) / .055);
+}
+
+.dashboard :global(.rk-cx-q-vacia) {
+  margin: 0;
+  padding: 28px 16px;
+  border: 1px dashed var(--rx-b-card);
+  border-radius: var(--rk-radius-lg);
+  color: rgb(var(--rk-muted) / var(--rk-muted-alpha));
+  font-size: 12px;
+  text-align: center;
+}
+
+/* El dashboard analítico conserva todos sus componentes y datos,
+   pero ahora se integra en una rejilla amplia de control. */
+.dashboard :global(.rk-dash) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard :global(.rk-dash [data-vista="Dashboard"]:not([hidden])) {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 16px;
+}
+
+.dashboard :global(.rk-dash [data-vista="Dashboard"] > .rk-vh) {
+  display: none;
+}
+
+.dashboard :global(.rk-dash [data-vista="Dashboard"] > div:not(.rk-db)) {
+  grid-column: span 8;
+  min-width: 0;
+  margin: 0 !important;
+}
+
+.dashboard :global(.rk-dash .rk-db) {
+  display: contents;
+}
+
+.dashboard :global(.rk-dash .rk-pl) {
+  grid-column: span 4;
+  border-radius: var(--rk-radius-xl);
+}
+
+.dashboard :global(.rk-dash .rk-k2c) {
+  grid-column: span 4;
+  min-width: 0;
+  border-radius: var(--rk-radius-xl);
+  padding: 20px;
+}
+
+.dashboard :global(.rk-dash .rk-db > :nth-child(n + 4)) {
+  grid-column: span 6;
+  min-width: 0;
+}
+
+.dashboard :global(.rk-dash .rk-ing) {
+  height: 100%;
+  border-radius: var(--rk-radius-xl);
+}
+
+.dashboard :global(.rk-cx-panel) {
+  width: 100%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dashboard :global(.rk-cx-badge:hover),
+  .dashboard :global(.rk-cx-sel:hover) {
+    border-color: var(--rx-b-boton-activo);
+    background: rgb(var(--rk-foreground) / .07);
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 1100px) {
+  .dashboard :global(.rk-cx-kp) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard :global(.rk-cx-g4) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard :global(.rk-cx-av) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard :global(.rk-dash [data-vista="Dashboard"] > div:not(.rk-db)) {
+    grid-column: span 12;
+  }
+
+  .dashboard :global(.rk-dash .rk-pl),
+  .dashboard :global(.rk-dash .rk-k2c) {
+    grid-column: span 6;
+  }
+
+  .dashboard :global(.rk-dash .rk-db > :nth-child(n + 4)) {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard :global(.rk-cx-w) {
+    padding: 18px 14px 36px;
+  }
+
+  .dashboard :global(.rk-cx-kp) {
+    gap: 10px;
+  }
+
+  .dashboard :global(.rk-cx-kp > *) {
+    min-height: 112px;
+    padding: 14px;
+    border-radius: var(--rk-radius-lg);
+  }
+
+  .dashboard :global(.rk-cx-sec) {
+    margin-bottom: 16px;
+    padding: 15px;
+    border-radius: var(--rk-radius-lg);
+  }
+
+  .dashboard :global(.rk-cx-sh) {
+    align-items: flex-start;
+  }
+
+  .dashboard :global(.rk-cx-g4) {
+    gap: 10px;
+  }
+
+  .dashboard :global(.rk-cx-av) {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard :global(.rk-dash [data-vista="Dashboard"]:not([hidden])) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .dashboard :global(.rk-dash [data-vista="Dashboard"] > div:not(.rk-db)) {
+    grid-column: 1 / -1;
+  }
+
+  .dashboard :global(.rk-dash .rk-pl),
+  .dashboard :global(.rk-dash .rk-k2c),
+  .dashboard :global(.rk-dash .rk-db > :nth-child(n + 4)) {
+    grid-column: 1 / -1;
+  }
+
+  .dashboard :global(.rk-dash .rk-pl) {
+    border-radius: var(--rk-radius-lg);
+  }
+
+  .dashboard :global(.rk-dash .rk-k2c) {
+    padding: 16px;
+    border-radius: var(--rk-radius-lg);
+  }
+
+  .dashboard :global(.rk-cx-qh),
+  .dashboard :global(.rk-cx-qr) {
+    gap: 10px;
+    padding-inline: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard :global(.rk-cx-badge),
+  .dashboard :global(.rk-cx-sel) {
+    transition: none;
+  }
+}
