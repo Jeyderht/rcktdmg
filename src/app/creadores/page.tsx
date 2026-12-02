@@ -67,11 +67,11 @@ export default async function CreatorsPage() {
     <>
       <Navbar />
 
-      <main className="mx-auto w-full rk-catalog-width rk-page">
+      <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-8 sm:px-5 lg:pb-24 lg:pt-12">
 
         {/* ENCABEZADO */}
         <section className="rk-enter">
-          <div className="rk-glass relative overflow-hidden rounded-rk-xl px-5 py-8 text-center sm:px-10 sm:py-12">
+          <div className="rk-glass relative overflow-hidden rounded-rk-xl px-6 py-12 text-center sm:rounded-rk-xl sm:px-10 sm:py-16">
             <div
               aria-hidden
               className="pointer-events-none absolute -top-28 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full rk-halo-marca blur-3xl"
@@ -147,7 +147,7 @@ export default async function CreatorsPage() {
               Creadores en RcktX
             </h2>
 
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {creators.map((creator) => {
                 const displayName =
                   creator.publicName || creator.name || "Creador";

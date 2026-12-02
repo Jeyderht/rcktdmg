@@ -31,7 +31,7 @@ export default async function ColeccionesComercialesPage() {
     <>
       <Navbar />
 
-      <main className="mx-auto w-full rk-catalog-width rk-page">
+      <main className="mx-auto w-full max-w-7xl px-4 pb-16 pt-6 sm:px-5 lg:px-8 lg:pb-20 lg:pt-10">
         <section className="rk-fade-up">
           <p className="rk-kicker">RcktX Store</p>
 
@@ -54,7 +54,7 @@ export default async function ColeccionesComercialesPage() {
               {colecciones.length === 1 ? "colección" : "colecciones"}
             </p>
 
-            <div className="rk-fade-up rk-enter-1 mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
+            <div className="rk-fade-up rk-enter-1 mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {colecciones.map((coleccion) => (
                 <ColeccionCard
                   key={coleccion.id}

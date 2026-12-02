@@ -101,7 +101,7 @@ export default function LoginPage() {
           </p>
         </div>
 
-        <div className="rk-auth-card rk-panel-surface rk-enter rk-enter-1">
+        <div className="rk-auth-card rk-enter rk-enter-1">
           <nav className="rk-tabs rk-tabs-track" aria-label="Acceso">
             <Link href="/login" className="rk-tab" aria-current="page">
               Iniciar sesión

@@ -345,7 +345,7 @@ export default async function Store({ searchParams }: StoreProps) {
       <Navbar />
 
       {/* El margen lateral (16/24/32 px + zona segura) lo pone .rk-explorar en el CSS. */}
-      <main className="rk-explorar mx-auto w-full rk-catalog-width rk-page">
+      <main className="rk-explorar mx-auto w-full max-w-7xl pb-16 pt-6 lg:pb-20 lg:pt-10">
 
         {/* ══════════ CABECERA ══════════ */}
         {/* Sin cabecera visible: las pestañas van justo bajo la barra.
@@ -434,7 +434,7 @@ export default async function Store({ searchParams }: StoreProps) {
 
         {/* ══════════ FILTROS Y RESULTADOS ══════════ */}
         {/* Ritmo vertical de la cabecera (16/12/16/16 en móvil): en el CSS. */}
-        <div className="rk-explorar-cuerpo flex gap-6">
+        <div className="rk-explorar-cuerpo flex gap-8">
           <FiltrosSidebar
             actuales={parametrosActivos}
             formatos={formatos}

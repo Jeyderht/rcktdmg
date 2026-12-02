@@ -144,12 +144,12 @@ export function DialogosProvider({ children }: { children: React.ReactNode }) {
           e.preventDefault();
           terminar(pedido?.tipo === "avisar");
         }}
-        className="rk-panel-surface m-auto w-[min(26rem,calc(100vw-2rem))] rounded-rk-md p-0 text-ink backdrop:bg-black/40 backdrop:backdrop-blur-sm"
+        className="rk-glass-strong m-auto w-[min(26rem,calc(100vw-2rem))] rounded-rk-md p-0 text-ink backdrop:bg-black/40 backdrop:backdrop-blur-sm"
       >
         {pedido && (
           <form
             method="dialog"
-            className="p-5 sm:p-6"
+            className="p-5"
             onSubmit={(e) => {
               e.preventDefault();
               if (!vacio) terminar(true);
@@ -192,7 +192,7 @@ export function DialogosProvider({ children }: { children: React.ReactNode }) {
                 <button
                   type="button"
                   onClick={() => terminar(false)}
-                  className="rk-btn rk-btn-line min-h-[44px]"
+                  className="rk-btn rk-btn-line rk-btn-compact"
                 >
                   {pedido.opciones.cancelar ?? "Cancelar"}
                 </button>
@@ -202,7 +202,7 @@ export function DialogosProvider({ children }: { children: React.ReactNode }) {
                 type="submit"
                 autoFocus={pedido.tipo !== "texto"}
                 disabled={vacio}
-                className={`rk-btn min-h-[44px] ${
+                className={`rk-btn rk-btn-compact ${
                   pedido.tipo !== "avisar" && pedido.opciones.peligro
                     ? "rk-btn-danger"
                     : "rk-btn-primary"

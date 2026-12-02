@@ -96,7 +96,7 @@ export default function RegistroPage() {
           </p>
         </div>
 
-        <div className="rk-auth-card rk-panel-surface rk-enter rk-enter-1">
+        <div className="rk-auth-card rk-enter rk-enter-1">
           <nav className="rk-tabs rk-tabs-track" aria-label="Acceso">
             <Link href={conDestino("/login", destino)} className="rk-tab">
               Iniciar sesión

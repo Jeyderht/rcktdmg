@@ -140,7 +140,7 @@ export default async function ColeccionComercialPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(migas) }}
       />
 
-      <main className="mx-auto w-full max-w-6xl rk-page">
+      <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-5 sm:px-5 lg:pb-20 lg:pt-8">
 
         {/* ══════════ BREADCRUMBS ══════════ */}
         <nav
@@ -164,7 +164,7 @@ export default async function ColeccionComercialPage({
           </span>
         </nav>
 
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-10">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-12">
 
           {/* ══════════ PORTADA ══════════ */}
           <div className="rk-fade-up w-full min-w-0">
