@@ -1,4 +1,5 @@
 import Image from "next/image";
+import styles from "./InicioAdminCx.module.css";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -145,6 +146,7 @@ export default async function InicioAdminCx({
   });
 
   return (
+    <div className={styles.dashboard}>
     <div className="rk-cx">
       <HeroAdminCx diapositivas={diapositivas} pendientes={pendientes} />
 
@@ -313,6 +315,7 @@ export default async function InicioAdminCx({
           {children}
         </section>
       </div>
+    </div>
     </div>
   );
 }
