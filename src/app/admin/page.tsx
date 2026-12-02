@@ -147,7 +147,7 @@ export default async function Admin() {
 
       <div data-vista="Dashboard">
         {/* El banner hace de cabecera visible; el h1 queda para lectores de pantalla. */}
-        <header className="rk-vh sr-only">
+        <header className="rk-vh rk-admin-greeting">
           <h1 className="rk-title">Dashboard</h1>
           <p>
             Bienvenido, {adminName} · {mesActual}
