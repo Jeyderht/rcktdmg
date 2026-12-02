@@ -294,3 +294,70 @@ main.mx-auto.w-full,
     padding-top: 32px;
   }
 }
+
+/* Paleta de RcktX, a partir de RcktX/tokens.css del paquete de marca. */
+:root {
+  --pal-claro-fondo: 238 241 246;
+  --pal-claro-fondo-2: var(--pal-claro-fondo);
+  --pal-claro-texto: 21 22 27;
+  --pal-claro-atenuado: 112 114 119;
+  --pal-claro-tenue: var(--pal-claro-atenuado);
+  --pal-claro-plata: var(--pal-claro-atenuado);
+  --pal-claro-linea: var(--pal-claro-texto);
+  --pal-claro-contorno: var(--pal-claro-texto);
+  --pal-claro-primario: var(--pal-claro-texto);
+  --pal-claro-letras-1: var(--pal-claro-texto);
+  --pal-claro-estrella: 214 142 110;
+
+  --pal-oscuro-fondo: 8 9 12;
+  --pal-oscuro-fondo-2: var(--pal-oscuro-fondo);
+  --pal-oscuro-superficie: 23 23 27;
+  --pal-oscuro-elevado: 28 29 34;
+  --pal-oscuro-tarjeta: 23 24 29;
+  --pal-oscuro-texto: 236 236 241;
+  --pal-oscuro-atenuado: 145 145 150;
+  --pal-oscuro-tenue: var(--pal-oscuro-atenuado);
+  --pal-oscuro-titular: var(--pal-oscuro-texto);
+  --pal-oscuro-letras-1: var(--pal-oscuro-texto);
+  --pal-oscuro-estrella: 248 206 184;
+
+  --pal-claro-marca-frio: 200 201 214;
+  --pal-claro-marca-centro: 244 242 241;
+  --pal-claro-marca-calido: 248 214 198;
+  --pal-claro-marca-tinta: var(--pal-claro-texto);
+  --pal-claro-marca-lavanda: var(--pal-claro-marca-frio);
+  --pal-claro-marca-durazno: var(--pal-claro-marca-calido);
+  --pal-oscuro-marca-frio: var(--pal-claro-marca-frio);
+  --pal-oscuro-marca-centro: var(--pal-claro-marca-centro);
+  --pal-oscuro-marca-calido: var(--pal-claro-marca-calido);
+  --pal-oscuro-marca-tinta: var(--pal-claro-marca-tinta);
+  --pal-oscuro-marca-lavanda: var(--pal-claro-marca-lavanda);
+  --pal-oscuro-marca-durazno: var(--pal-claro-marca-durazno);
+}
+
+:root,
+[data-theme="light"] {
+  --rk-border-alpha: 0.075;
+  --rk-border-strong-alpha: 0.141;
+}
+
+[data-theme="dark"] {
+  --rk-border-alpha: 0.086;
+  --rk-border-strong-alpha: 0.161;
+}
+
+/* El CTA de membresía lleva su propio fondo blanco sobre la portada. */
+:is([data-theme], [data-theme] .rk-dash, [data-theme] .rk-cx-hero)
+  .rk-btn.rk-btn-primary:not(.rk-bloqueo-boton) {
+  --rk-pri-fondo: var(--rk-marca-degradado);
+  background: var(--rk-pri-fondo);
+  border-color: transparent;
+  color: rgb(var(--rk-marca-tinta));
+}
+
+:is([data-theme], [data-theme] .rk-dash, [data-theme] .rk-cx-hero)
+  .rk-btn.rk-btn-primary:not(.rk-bloqueo-boton):is(:hover, :focus-visible, :active):not(:disabled) {
+  background: var(--rk-pri-fondo);
+  color: rgb(var(--rk-marca-tinta));
+  filter: none;
+}
