@@ -382,8 +382,8 @@ main.mx-auto.w-full,
   box-shadow: none;
 }
 
-[data-theme] .rk-explorar .rk-filtros-escritorio .rk-filter-option[aria-current="true"] {
-  color: rgb(var(--pal-claro-marca-tinta));
+[data-theme] :is(.rk-buscador-hero, .rk-explorar-buscador) .rk-buscador-accion:focus-visible {
+  outline-color: rgb(var(--rk-foreground));
 }
 
 [data-theme] .rk-explorar .rk-filtros-escritorio .rk-filter-option[aria-current="true"]::before {
