@@ -361,3 +361,42 @@ main.mx-auto.w-full,
   color: rgb(var(--rk-marca-tinta));
   filter: none;
 }
+
+/* El buscador es la acción principal del hero y del catálogo. */
+[data-theme] :is(.rk-buscador-hero, .rk-explorar-buscador) .rk-buscador-accion,
+[data-theme] :is(.rk-buscador-hero, .rk-explorar-buscador) .rk-buscador-accion:is(:hover, :focus-visible, :active) {
+  background: var(--rk-marca-degradado);
+  border-color: rgb(var(--pal-claro-marca-tinta) / 0.14);
+  color: rgb(var(--pal-claro-marca-tinta));
+}
+
+[data-theme] .rk-explorar .rk-chip.rk-chip-active {
+  background: var(--rk-marca-degradado);
+  border-color: rgb(var(--pal-claro-marca-tinta) / 0.14);
+  color: rgb(var(--pal-claro-marca-tinta));
+}
+
+[data-theme] .rk-explorar .rk-chip.rk-chip-active::before,
+[data-theme] .rk-explorar .rk-chip.rk-chip-active::after {
+  background: transparent;
+  box-shadow: none;
+}
+
+[data-theme] .rk-explorar .rk-filtros-escritorio .rk-filter-option[aria-current="true"] {
+  color: rgb(var(--pal-claro-marca-tinta));
+}
+
+[data-theme] .rk-explorar .rk-filtros-escritorio .rk-filter-option[aria-current="true"]::before {
+  background: var(--rk-marca-degradado);
+}
+
+[data-theme] .rk-footer-cta::after {
+  background: conic-gradient(
+    from var(--rk-luz),
+    transparent 250deg,
+    rgb(var(--rk-marca-frio)) 290deg,
+    rgb(var(--rk-marca-centro)) 320deg,
+    rgb(var(--rk-marca-calido)) 350deg,
+    transparent 360deg
+  );
+}
