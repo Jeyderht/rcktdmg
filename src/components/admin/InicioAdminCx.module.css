@@ -235,7 +235,25 @@
 }
 
 .dashboard :global(.rk-dash [data-vista="Dashboard"] > .rk-vh) {
-  display: none;
+  display: grid;
+  grid-column: 1 / -1;
+  gap: 5px;
+  margin: 0 0 2px;
+  padding: 2px 0 8px;
+}
+
+.dashboard :global(.rk-admin-greeting h1) {
+  margin: 0;
+  color: var(--rx-texto);
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 650;
+  letter-spacing: -.04em;
+}
+
+.dashboard :global(.rk-admin-greeting p) {
+  margin: 0;
+  color: rgb(var(--rk-muted) / var(--rk-muted-alpha));
+  font-size: 12px;
 }
 
 .dashboard :global(.rk-dash [data-vista="Dashboard"] > div:not(.rk-db)) {
@@ -379,4 +397,20 @@
   .dashboard :global(.rk-cx-sel) {
     transition: none;
   }
+}
+
+
+/* El panel de analítica se integra sin una tarjeta exterior redundante. */
+.dashboard :global(.rk-cx-sec:has(.rk-cx-panel)) {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.dashboard :global(.rk-cx-sec:has(.rk-cx-panel) > .rk-cx-sh) {
+  margin: 0 0 16px;
+  padding-inline: 2px;
 }
