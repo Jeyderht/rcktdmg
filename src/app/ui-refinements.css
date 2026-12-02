@@ -333,7 +333,7 @@ main.mx-auto.w-full,
   border-radius: 16px;
 }
 
-[data-theme] .rk-buscador {
+[data-theme] .rk-buscador:not(.rk-buscador-hero) {
   min-height: 48px;
   border-radius: 14px;
   background: rgb(var(--rk-surface));
@@ -341,7 +341,7 @@ main.mx-auto.w-full,
   box-shadow: none;
 }
 
-[data-theme] .rk-buscador:focus-within {
+[data-theme] .rk-buscador:not(.rk-buscador-hero):focus-within {
   outline: 2px solid rgb(var(--rk-foreground) / .55);
   outline-offset: 2px;
 }
