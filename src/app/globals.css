@@ -21049,7 +21049,7 @@ html[data-theme] .rk-faq-icon::before {
 }
 
 /*
-  DESBLOQUEO (vista previa para miembros, ImagenDesbloqueada.tsx).
+  DESBLOQUEO (para miembros, ImagenDesbloqueada.tsx).
   La imagen real de un recurso solo para registrados, ya con sesión,
   entra desde la miniatura desenfocada que tiene debajo: opacidad y
   desenfoque en --rx-t-entrada (300 ms). La marca data-cargada la

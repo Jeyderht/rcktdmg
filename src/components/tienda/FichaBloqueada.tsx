@@ -37,7 +37,7 @@ export default function FichaBloqueada({
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-4 text-center">
           <p className="rk-glass-on-image inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-medium">
             <Lock size={13} aria-hidden />
-            Vista previa para miembros
+            Para miembros
           </p>
 
           <div className="flex w-full max-w-[13rem] flex-col gap-2">

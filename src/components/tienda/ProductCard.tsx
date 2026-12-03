@@ -127,7 +127,7 @@ export default function ProductCard({
       {/* CONTENIDO VISUAL 9:16 (sin enlace si va bloqueada) */}
       <MarcoEnlazado
         href={ficha}
-        label={bloqueo ? `${product.name}: vista previa para miembros` : product.name}
+        label={bloqueo ? `${product.name}: para miembros` : product.name}
         enlazar={!bloqueo}
       >
         {/*
@@ -163,7 +163,7 @@ export default function ProductCard({
                 <Link
                   href={ficha}
                   className="absolute inset-0"
-                  aria-label={`${product.name}: vista previa para miembros`}
+                  aria-label={`${product.name}: para miembros`}
                 />
               )}
 
