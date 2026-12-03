@@ -33,69 +33,69 @@
     §12  SISTEMA DE INTERACCIÓN                                           3073–3855
     §13  A. BOTONES                                                       3856–4412
     §14  B · C · D                                                        4413–4745
-    §15  TARJETA DE RECURSO  ·  .rk-tarjeta  (estilo web3)                4746–4931
-    §16  VIDRIO SOBRE IMAGEN  ·  tokens --rk-gv-*                         4932–4951
-    §17  E. CANTIDAD Y BOTÓN DE ICONO  ·  rk-stepper · rk-icon-button     4952–5203
-    §18  C2. TARJETA DE RECURSO · versión refinada                        5204–5376
-    §19  F. ARTÍCULO DEL CARRITO  ·  rk-cart-item                         5377–5571
-    §20  G. LÍNEAS DE SEPARACIÓN  ·  rk-divider                           5572–5623
-    §21  H. CHIPS Y BADGES  ·  rk-chip · rk-badge                         5624–5843
-    §22  I. MENÚ INFERIOR  ·  rk-dock (solo iconos, vidrio)               5844–6151
-    §23  J. BARRA SUPERIOR Y BUSCADOR  ·  rk-topbar · rk-buscador         6152–6535
-    §24  K. SELECTOR DE TEMA  ·  rk-theme-toggle  (ThemeToggle.tsx)       6536–6675
-    §25  L. TARJETAS DE INFORMACIÓN  ·  rk-card                           6676–6755
-    §26  M. PASOS  ·  rk-step (pasos, ofertas)                            6756–6876
-    §27  N. RESUMEN DEL PEDIDO  ·  rk-receipt                             6877–7111
-    §28  Q. TARJETAS DE PLANES  ·  rk-plan                                7112–7297
-    §29  R. COMPARACIÓN DE PLANES  ·  rk-compare                          7298–7633
-    §30  S. PREGUNTAS FRECUENTES  ·  rk-faq                               7634–8128
-    §31  T. PESTAÑAS Y PANEL LATERAL  ·  rk-tabs · rk-panel-*             8129–8369
-    §32  U. CARGA Y VACÍOS  ·  rk-skeleton · rk-empty                     8370–8552
-    §33  V. SUBIDA DE ARCHIVOS  ·  rk-upload · rk-progress                8553–8861
-    §34  W. TABLAS  ·  rk-table · rk-pagination                           8862–9109
-    §35  X. PERFIL Y MÉTRICAS  ·  rk-profile · rk-tabs-track · rk-stat    9110–9350
-    §36  Y. MENÚ DE CUENTA  ·  rk-avatar-btn · rk-menu                    9351–9724
-    §37  Z. RESEÑAS  ·  rk-rating · rk-stars · rk-review                  9725–10127
-    §38  AA. NOTIFICACIONES  ·  rk-notif-*                                10128–10495
-    §39  AB. DETALLE DEL RECURSO  ·  rk-buy · rk-creator · rk-specs · rk- 10496–10818
-    §40  AC. FILTROS DE TIENDA  ·  rk-filter-* · rk-swatch · rk-sheet-*   10819–11103
-    §41  AD. ACCESO (login · registro)  ·  rk-auth-*                      11104–11340
-    §42  AF. CHECKOUT  ·  rk-steps-line · rk-pay-safe (+ rk-receipt)      11341–11470
-    §43  AG. CONFIRMACIÓN DEL PEDIDO  ·  rk-done-*                        11471–11682
-    §44  AH. PIE DE PÁGINA  ·  rk-footer-*                                11683–12120
-    §45  AI. TABLAS DEL PANEL (admin · creador)  ·  rk-row-card · rk-tabl 12121–12378
-    §46  AJ. AJUSTE GENERAL · el resto de páginas toma el estilo nuevo    12379–12587
-    §47  AK. PERFIL PÚBLICO DEL CREADOR  ·  rk-hero-*                     12588–12968
-    §48  AL. PANEL DEL CREADOR (tablero)  ·  rk-dash-*                    12969–13450
-    §49  AE. COLORES DE MARCA  ·  frío → centro → cálido                  13451–13718
-    §50  AM. PIEZAS FINALES  ·  rk-step-index · rk-toast-mini · rk-check- 13719–13797
-    §51  AN. VISOR DE HISTORIAS  ·  rk-story-*  ·  rk-btn-added           13798–13955
-    §52  AO. BANDA ÓNICE EN TEMA CLARO  ·  .rk-onyx                       13956–14073
-    §53  AP. FAQ (enlaces) Y CERRAR SESIÓN  ·  rk-faq-a a · rk-btn-logout 14074–14122
-    §54  AQ. BOTONES DE ICONO DE LA BARRA SUPERIOR  ·  .rk-topbar-actions 14123–14158
-    §55  AR. CATEGORÍAS COMO CARPETA  ·  rk-folder-*                      14159–14494
-    §56  AS. ETIQUETAS Y BOTONES SOBRE IMÁGENES · .rk-glass-on-image      14495–14563
-    §57  AT. SLIDER DE PORTADAS DEL INICIO  ·  rk-promo-*                 14564–14919
-    §58  AV · CTA final con la modelo (estilo hero)                       14920–14973
-    §59  AW · Ecosistema: fila con núcleo hexagonal                       14974–15236
-    §60  AX. PANTALLA DE CARGA (app/loading.tsx)                          15237–15318
-    §61  AY. ISOTIPO (components/layout/Isotipo.tsx)                      15319–15336
-    §62  AZ. SEPARADOR ANTES DEL PIE (Footer.tsx)                         15337–15393
-    §63  BA. TIENDA EN GALERÍA (app/tienda/GaleriaTienda.tsx)             15394–15524
-    §64  rk-vacio · Estado vacío con ilustración (VacioCaja.tsx)          15525–15844
-    §65  rk-hc · Hero «Todo lo que necesitas para crear mejor»            15845–16200
-    §66  rk-rol · Interruptor de rol en la barra superior (Navbar)        16201–16456
-    §67  rk-sp · Slider de portadas a todo el ancho (SliderPortadas.tsx)  16457–16670
-    §68  rk-qb · «¿Qué estás buscando?» (QueBuscas.tsx)                   16671–17043
-    §69  rk-cc · Catálogo por categoría del inicio (CatalogoCategorias.ts 17044–17377
-    §70  BC. DASHBOARD DEL ADMIN (app/admin/page.tsx)                     17378–20269
-    §71  BB. INICIO (encargo de la home)                                  20270–21136
-    §72  Inicio · vender más                                              21137–22042
-    §73  Explorar (tienda)                                                22043–22539
-    §74  Marco de app de la cuenta (PanelShell / PanelNav)                22540–23056
-    §75  Inicios con imágenes (rk-cx-*)                                   23057–24421
-    §76  Vista previa al subir (rk-vp-*)                                  24422–24642
-    §77  Recurso bloqueado sin sesión (rk-bloqueo-*)                      24643–24821
+    §15  TARJETA DE RECURSO  ·  .rk-tarjeta  (estilo web3)                4746–4954
+    §16  VIDRIO SOBRE IMAGEN  ·  tokens --rk-gv-*                         4955–4974
+    §17  E. CANTIDAD Y BOTÓN DE ICONO  ·  rk-stepper · rk-icon-button     4975–5226
+    §18  C2. TARJETA DE RECURSO · versión refinada                        5227–5399
+    §19  F. ARTÍCULO DEL CARRITO  ·  rk-cart-item                         5400–5594
+    §20  G. LÍNEAS DE SEPARACIÓN  ·  rk-divider                           5595–5646
+    §21  H. CHIPS Y BADGES  ·  rk-chip · rk-badge                         5647–5866
+    §22  I. MENÚ INFERIOR  ·  rk-dock (solo iconos, vidrio)               5867–6174
+    §23  J. BARRA SUPERIOR Y BUSCADOR  ·  rk-topbar · rk-buscador         6175–6558
+    §24  K. SELECTOR DE TEMA  ·  rk-theme-toggle  (ThemeToggle.tsx)       6559–6698
+    §25  L. TARJETAS DE INFORMACIÓN  ·  rk-card                           6699–6778
+    §26  M. PASOS  ·  rk-step (pasos, ofertas)                            6779–6899
+    §27  N. RESUMEN DEL PEDIDO  ·  rk-receipt                             6900–7134
+    §28  Q. TARJETAS DE PLANES  ·  rk-plan                                7135–7320
+    §29  R. COMPARACIÓN DE PLANES  ·  rk-compare                          7321–7656
+    §30  S. PREGUNTAS FRECUENTES  ·  rk-faq                               7657–8151
+    §31  T. PESTAÑAS Y PANEL LATERAL  ·  rk-tabs · rk-panel-*             8152–8392
+    §32  U. CARGA Y VACÍOS  ·  rk-skeleton · rk-empty                     8393–8575
+    §33  V. SUBIDA DE ARCHIVOS  ·  rk-upload · rk-progress                8576–8884
+    §34  W. TABLAS  ·  rk-table · rk-pagination                           8885–9132
+    §35  X. PERFIL Y MÉTRICAS  ·  rk-profile · rk-tabs-track · rk-stat    9133–9373
+    §36  Y. MENÚ DE CUENTA  ·  rk-avatar-btn · rk-menu                    9374–9747
+    §37  Z. RESEÑAS  ·  rk-rating · rk-stars · rk-review                  9748–10150
+    §38  AA. NOTIFICACIONES  ·  rk-notif-*                                10151–10518
+    §39  AB. DETALLE DEL RECURSO  ·  rk-buy · rk-creator · rk-specs · rk- 10519–10841
+    §40  AC. FILTROS DE TIENDA  ·  rk-filter-* · rk-swatch · rk-sheet-*   10842–11126
+    §41  AD. ACCESO (login · registro)  ·  rk-auth-*                      11127–11363
+    §42  AF. CHECKOUT  ·  rk-steps-line · rk-pay-safe (+ rk-receipt)      11364–11493
+    §43  AG. CONFIRMACIÓN DEL PEDIDO  ·  rk-done-*                        11494–11705
+    §44  AH. PIE DE PÁGINA  ·  rk-footer-*                                11706–12143
+    §45  AI. TABLAS DEL PANEL (admin · creador)  ·  rk-row-card · rk-tabl 12144–12401
+    §46  AJ. AJUSTE GENERAL · el resto de páginas toma el estilo nuevo    12402–12610
+    §47  AK. PERFIL PÚBLICO DEL CREADOR  ·  rk-hero-*                     12611–12991
+    §48  AL. PANEL DEL CREADOR (tablero)  ·  rk-dash-*                    12992–13473
+    §49  AE. COLORES DE MARCA  ·  frío → centro → cálido                  13474–13741
+    §50  AM. PIEZAS FINALES  ·  rk-step-index · rk-toast-mini · rk-check- 13742–13820
+    §51  AN. VISOR DE HISTORIAS  ·  rk-story-*  ·  rk-btn-added           13821–13978
+    §52  AO. BANDA ÓNICE EN TEMA CLARO  ·  .rk-onyx                       13979–14096
+    §53  AP. FAQ (enlaces) Y CERRAR SESIÓN  ·  rk-faq-a a · rk-btn-logout 14097–14145
+    §54  AQ. BOTONES DE ICONO DE LA BARRA SUPERIOR  ·  .rk-topbar-actions 14146–14181
+    §55  AR. CATEGORÍAS COMO CARPETA  ·  rk-folder-*                      14182–14517
+    §56  AS. ETIQUETAS Y BOTONES SOBRE IMÁGENES · .rk-glass-on-image      14518–14586
+    §57  AT. SLIDER DE PORTADAS DEL INICIO  ·  rk-promo-*                 14587–14942
+    §58  AV · CTA final con la modelo (estilo hero)                       14943–14996
+    §59  AW · Ecosistema: fila con núcleo hexagonal                       14997–15259
+    §60  AX. PANTALLA DE CARGA (app/loading.tsx)                          15260–15341
+    §61  AY. ISOTIPO (components/layout/Isotipo.tsx)                      15342–15359
+    §62  AZ. SEPARADOR ANTES DEL PIE (Footer.tsx)                         15360–15416
+    §63  BA. TIENDA EN GALERÍA (app/tienda/GaleriaTienda.tsx)             15417–15547
+    §64  rk-vacio · Estado vacío con ilustración (VacioCaja.tsx)          15548–15867
+    §65  rk-hc · Hero «Todo lo que necesitas para crear mejor»            15868–16223
+    §66  rk-rol · Interruptor de rol en la barra superior (Navbar)        16224–16479
+    §67  rk-sp · Slider de portadas a todo el ancho (SliderPortadas.tsx)  16480–16693
+    §68  rk-qb · «¿Qué estás buscando?» (QueBuscas.tsx)                   16694–17066
+    §69  rk-cc · Catálogo por categoría del inicio (CatalogoCategorias.ts 17067–17400
+    §70  BC. DASHBOARD DEL ADMIN (app/admin/page.tsx)                     17401–20292
+    §71  BB. INICIO (encargo de la home)                                  20293–21159
+    §72  Inicio · vender más                                              21160–22065
+    §73  Explorar (tienda)                                                22066–22562
+    §74  Marco de app de la cuenta (PanelShell / PanelNav)                22563–23079
+    §75  Inicios con imágenes (rk-cx-*)                                   23080–24444
+    §76  Vista previa al subir (rk-vp-*)                                  24445–24665
+    §77  Recurso bloqueado sin sesión (rk-bloqueo-*)                      24666–24844
 
    Lo que no tiene banner propio dentro de una sección está explicado
    en el comentario de su regla. Avisos «No tocar la forma»: lengüetas
@@ -4920,6 +4920,29 @@ table .rk-btn:hover:not(:disabled) {
   .rk-tarjeta:hover .rk-tarjeta-nombre {
     opacity: 0.7;
   }
+}
+
+/*
+  GRATIS: la única píldora sólida de la tarjeta.
+
+  El sistema es monocromo (§0: éxito, aviso y peligro son todos
+  negro o blanco), así que esta insignia no puede destacar por
+  color. Destaca por ser la única que no es vidrio: blanco macizo
+  con texto negro, 21:1, legible sobre cualquier portada y en los
+  dos temas, sin velo ni sombra de apoyo.
+
+  No existe su contraria «Premium»: el precio ya está en la
+  tarjeta, así que decir «de pago» sería repetirlo.
+*/
+.rk-tarjeta-gratis {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgb(var(--pal-blanco));
+  color: rgb(var(--pal-negro));
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 @media (prefers-reduced-motion: reduce) {

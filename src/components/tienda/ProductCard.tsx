@@ -8,7 +8,7 @@ import Link from "next/link";
 
 import AgregarTarjeta from "@/components/tienda/AgregarTarjeta";
 import FavoriteButton from "@/components/tienda/FavoriteButton";
-import { getPriceDisplay, formatPrice } from "@/lib/pricing";
+import { getPriceDisplay, etiquetaPrecio, formatPrice } from "@/lib/pricing";
 import type { BloqueoTarjeta, Desbloqueo } from "@/lib/vista-recurso";
 import ImagenDesbloqueada from "@/components/tienda/ImagenDesbloqueada";
 import FondoBloqueado from "@/components/tienda/FondoBloqueado";
@@ -116,6 +116,23 @@ export default function ProductCard({
   );
 
   /*
+    FORMATO SOBRE LA IMAGEN: solo en la variante de solo imagen,
+    que no tiene fila de texto donde enseñarlo, y nunca en una
+    tarjeta bloqueada: ahí el aviso cuenta sus filas de pie
+    (§77) y una píldora más le descuadraría el hueco.
+
+    Es un dato de cualquier recurso, no de una categoría: vale
+    igual para un flyer, una plantilla o una pieza corporativa.
+  */
+  const formatoEnImagen =
+    soloImagen && !bloqueo ? (product.fileFormat ?? null) : null;
+
+  /** ¿Hay fila de distintivos al pie? El precio se sube por encima. */
+  const filaDistintivos = Boolean(
+    product.esPack || product.soloRegistrados || formatoEnImagen
+  );
+
+  /*
     El envoltorio existe solo para la lengüeta luminosa: la
     dibuja su ::before y queda POR DETRÁS de la tarjeta. No
     recorta nada, porque un overflow oculto aquí se la comería.
@@ -211,18 +228,35 @@ export default function ProductCard({
           )}
 
           {/* PRECIO (solo imagen): píldora abajo a la izquierda, sobre la
-              fila de distintivos («Pack», «Solo registrados») si la hay. */}
-          {soloImagen && (
-            <span className={`rk-glass-on-image pointer-events-none absolute left-2 rounded-full px-2 py-1 text-[10px] font-bold ${product.esPack || product.soloRegistrados ? "bottom-8" : "bottom-2"}`}>
-              {formatPrice(pricing.price)}
+              fila de distintivos (formato, «Pack», «Solo registrados»)
+              si la hay. Un recurso gratis no la lleva: ya lo dice su
+              insignia, y repetirlo sería ruido. */}
+          {soloImagen && !pricing.esGratis && (
+            <span className={`rk-glass-on-image pointer-events-none absolute left-2 rounded-full px-2 py-1 text-[10px] font-bold ${filaDistintivos ? "bottom-8" : "bottom-2"}`}>
+              {etiquetaPrecio(pricing.price)}
             </span>
           )}
 
-          {/* CATEGORÍA: vidrio sobre la imagen, imagen nítida (no en la
-              variante de solo imagen: ahí la pestaña ya dice la categoría) */}
-          {product.category && !soloImagen && (
-            <span className="rk-glass-on-image pointer-events-none absolute left-2 top-2 max-w-[calc(100%-3.25rem)] truncate rounded-full px-2.5 py-1 text-[10px] font-medium">
-              {product.category.name}
+          {/*
+            INSIGNIAS, arriba a la izquierda: «Gratis» primero y la
+            categoría después. «Gratis» va en las dos variantes
+            porque es lo único que dice si el visitante puede
+            llevarse el recurso; la categoría no entra en la de
+            solo imagen, donde la pestaña ya la dice.
+
+            El ancho máximo deja libre la esquina del favorito.
+          */}
+          {(pricing.esGratis || (product.category && !soloImagen)) && (
+            <span className="pointer-events-none absolute left-2 top-2 flex max-w-[calc(100%-3.25rem)] items-center gap-1">
+              {pricing.esGratis && (
+                <span className="rk-tarjeta-gratis shrink-0">Gratis</span>
+              )}
+
+              {product.category && !soloImagen && (
+                <span className="rk-glass-on-image truncate rounded-full px-2.5 py-1 text-[10px] font-medium">
+                  {product.category.name}
+                </span>
+              )}
             </span>
           )}
 
@@ -231,8 +265,14 @@ export default function ProductCard({
             «Solo registrados» solo llega al creador dueño y a la
             administración (lo decide el servidor).
           */}
-          {(product.esPack || product.soloRegistrados) && (
+          {filaDistintivos && (
             <span className="pointer-events-none absolute bottom-2 left-2 flex gap-1">
+              {formatoEnImagen && (
+                <span className="rk-glass-on-image rounded-full px-2 py-1 text-[9px] font-bold uppercase tracking-[0.18em]">
+                  {formatoEnImagen}
+                </span>
+              )}
+
               {product.esPack && (
                 <span className="rk-glass-on-image rounded-full px-2 py-1 text-[9px] font-bold uppercase tracking-[0.18em]">
                   Pack
@@ -314,10 +354,14 @@ export default function ProductCard({
         <hr className="rk-card-divider" />
 
         <div className="flex items-center gap-1.5">
-          <p className="rk-tarjeta-precio">
-            <span className="rk-card-currency">S/</span>
-            {pricing.price.toFixed(2)}
-          </p>
+          {pricing.esGratis ? (
+            <p className="rk-tarjeta-precio">Gratis</p>
+          ) : (
+            <p className="rk-tarjeta-precio">
+              <span className="rk-card-currency">S/</span>
+              {pricing.price.toFixed(2)}
+            </p>
+          )}
 
           {pricing.compareAtPrice !== null && (
             <p className="text-[11px] text-ink/45 line-through">
