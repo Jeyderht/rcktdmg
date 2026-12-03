@@ -95,7 +95,7 @@ export default function GaleriaTienda({
                 onClick={() => setAbierto(i)}
                 aria-label={
                   bloqueo
-                    ? `${p.name}: vista previa para miembros`
+                    ? `${p.name}: para miembros`
                     : `${p.name}: ver precio e información`
                 }
               >

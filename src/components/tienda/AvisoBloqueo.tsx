@@ -4,8 +4,8 @@ import { Lock } from "lucide-react";
 import { conDestino } from "@/lib/redireccion";
 
 /**
- * Aviso de una tarjeta bloqueada: candado, «Vista previa para
- * miembros» y «Regístrate gratis», sobre la miniatura oscurecida.
+ * Aviso de una tarjeta bloqueada: candado, «Para miembros» y
+ * «Regístrate gratis», sobre la miniatura.
  *
  * Es una capa aparte que no recibe clics salvo en su botón
  * (pointer-events, §77), así que el resto de la tarjeta se comporta
@@ -36,7 +36,7 @@ export default function AvisoBloqueo({
           <Lock aria-hidden />
         </div>
 
-        <p className="rk-bloqueo-texto">Vista previa para miembros</p>
+        <p className="rk-bloqueo-texto">Para miembros</p>
 
         <Link
           href={conDestino("/registro", ficha)}
