@@ -18,10 +18,13 @@ se ejecuta en el build ni en el deploy.
 | `rellenar-marca-agua.ts` | Pasa las imágenes de recurso de antes de la marca a original privado + copia con marca y cambia sus URLs. No borra nada del almacén; deja un registro para revertir. | Vercel Blob + BD | `npx tsx scripts/rellenar-marca-agua.ts` (prueba) · `--ejecutar --host=<host>` · `--revertir=<registro> --host=<host>` |
 | `regenerar-miniaturas-bloqueadas.ts` | Rehace las miniaturas de los recursos «solo para registrados» generadas con un desenfoque anterior (ya no se envían a nadie). Idempotente. | BD (solo `miniaturaBloqueada`) | `npx tsx scripts/regenerar-miniaturas-bloqueadas.ts` (prueba) · `--ejecutar --host=<host que imprime la prueba>` |
 | `seed-categorias.mjs` | Crea las categorías comerciales que falten, reasigna productos, rellena `fileFormat` y aplica la etiqueta «pack». | BD | `node scripts/seed-categorias.mjs` (prueba) · `--ejecutar` |
+| `regenerar-indice-css.mjs` | Recalcula los rangos de línea del índice de secciones de `src/app/globals.css` desde los banners reales del cuerpo. No toca la base. Sale con error si una sección del índice no tiene banner, o al revés. | `src/app/globals.css`, y solo con `--ejecutar` | `node scripts/regenerar-indice-css.mjs` (prueba) · `--ejecutar` · opcional: la ruta de otra copia, para comprobar |
 
 Los `.mjs` leen `.env` y `.env.local` por su cuenta, porque corren fuera
 de Next; el `.ts` toma `DATABASE_URL` del entorno o de `.env` (Prisma).
-No imprimen tokens.
+No imprimen tokens. `regenerar-indice-css.mjs` es la excepción: no toca la
+base de datos ni lee variables de entorno, solo reescribe los números del
+índice de la hoja de estilos.
 
 ## `prisma/` (rellenos históricos)
 
